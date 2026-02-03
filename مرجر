@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* --- قسم الألوان والتنسيق (عدل هنا براحتك) --- */
+        :root {
+            --main-bg: #000000;      /* لون الخلفية (أسود) */
+            --main-purple: #A45EE5;  /* لون النصوص والأزرار (بنفسجي) */
+            --gold-accent: #D4AF37;  /* لون السعر والخط العلوي (ذهبي) */
+            --card-bg: #111111;      /* لون مربعات المنتجات */
+        }
+
+        body { background-color: var(--main-bg); color: #fff; font-family: sans-serif; margin: 0; padding: 0; }
+        .gold-line { background: linear-gradient(90deg, var(--gold-accent), #F9E275, var(--gold-accent)); height: 6px; width: 100%; position: fixed; top: 0; z-index: 1000; }
+        .header { padding: 70px 20px 20px; text-align: center; }
+        .store-title { color: var(--main-purple); font-size: 30px; font-weight: bold; }
+        .verify-badge { color: #2ecc71; border: 1px solid #2ecc71; padding: 5px 15px; border-radius: 20px; font-size: 13px; display: inline-block; background: rgba(46, 204, 113, 0.1); }
+        
+        /* تصميم المنتجات (مثل ريو ستور) */
+        .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 12px; }
+        .card { background: var(--card-bg); border: 1px solid #222; border-radius: 15px; overflow: hidden; position: relative; }
+        .card img { width: 100%; height: 180px; object-fit: cover; border-bottom: 1px solid #222; }
+        .info { padding: 10px; text-align: right; }
+        .name { font-size: 14px; color: #eee; margin-bottom: 5px; height: 35px; overflow: hidden; }
+        .price { color: var(--gold-accent); font-weight: bold; font-size: 18px; }
+        .add-btn { background: var(--main-purple); color: #fff; border: none; width: 100%; padding: 10px; border-radius: 10px; font-weight: bold; margin-top: 10px; cursor: pointer; }
+
+        footer { padding: 40px; text-align: center; border-top: 1px solid #222; }
+        .wa-link { color: #25d366; font-size: 40px; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="gold-line"></div>
+
+    <div class="header">
+        <div class="verify-badge"><i class="fas fa-check-circle"></i> موثق في العمل الحر</div>
+        <div class="store-title">مـتـجـر تـمـيـم</div>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://i.ibb.co/v4m0Yv9/reddead.jpg" alt="صورة المنتج">
+            <div class="info">
+                <div class="name">ريد ديد ريديملشن 2</div>
+                <div class="price">13.95 ريال</div>
+                <button class="add-btn">+ أضف للسلة</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://i.ibb.co/9N6Pz9zG/got.jpg" alt="صورة المنتج">
+            <div class="info">
+                <div class="name">حساب قيم اوف ثرونز</div>
+                <div class="price">11.85 ريال</div>
+                <button class="add-btn">+ أضف للسلة</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <a href="https://wa.me/966XXXXXXXXX" class="wa-link"><i class="fab fa-whatsapp"></i></a>
+        <p style="color: #666; font-size: 12px; margin-top: 15px;">رمز الوثيقة: FL-123456789</p>
+    </footer>
+</body>
+</html>
